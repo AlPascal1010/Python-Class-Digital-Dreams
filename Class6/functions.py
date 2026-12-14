@@ -192,10 +192,10 @@ def division(a, b):
         return a/b
 
 
-num1 = int(input("Enter the first Number:"))
-num2 = int(input("Enter the second Number:"))
+num1 = int(input("Enter the first Number: "))
+num2 = int(input("Enter the second Number: "))
 
-operator = input("Enter the operator for the desires calculation")
+operator = input("Enter the operator for the desires calculation: ")
 # result = 0;
 
 if operator == "+":
